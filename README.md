@@ -1,1 +1,1 @@
-# Omkar_Python_Project
+# data-analytics-and-python-projects
